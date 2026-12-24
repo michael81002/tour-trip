@@ -1,0 +1,3 @@
+export default function AboutPage() {
+  return <main className="pt-20"><section className="bg-[#F3EBDD] px-5 py-16 lg:px-8"><div className="mx-auto max-w-7xl"><p className="text-xs font-bold tracking-[0.2em] text-[#1F4D36]">ABOUT US</p><h1 className="mt-3 font-serif text-5xl font-bold">Your local Tanzania travel team</h1></div></section><section className="mx-auto max-w-7xl px-5 py-16 lg:px-8"><h2 className="font-serif text-3xl font-bold">Responsible, personal travel</h2><p className="mt-5 max-w-3xl leading-8 text-[#555]">Tanzania Tourism creates carefully planned journeys for international and domestic travellers. We are committed to respectful cultural experiences, local knowledge, safety and clear communication.</p></section></main>;
+}
